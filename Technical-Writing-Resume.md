@@ -55,3 +55,14 @@ Experienced Technical Writer with over 3+ years of expertise in creating clear, 
 * Online Robo help
 * Error Messages
 * Trouble shooting guides
+
+# Tools Knowledge
+* Swagger (API Documentation)
+* Postman (API Test)
+* Madcap Flare (Help Authoring)
+* GIT and GitHub (Repository and CMS)
+* Wiki Pages
+* Confluence and JIRA (Team Communication)
+* Markdown (Language)
+* Camtasia (Video Editing), Studio (Documentation), Adobe frame Maker - Basics
+* DITA XML - Basics
